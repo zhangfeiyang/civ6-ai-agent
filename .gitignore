@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Live runtime state & locks
+run_state/
+*.lock
+civ6_tuner_4318.lock
+.stop
+
+# Screen recordings & media
+recordings/
+*.mkv
+*.mp4
+*.avi
+*.wav
+*.png
+*.jpg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

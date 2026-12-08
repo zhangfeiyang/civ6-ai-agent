@@ -1,0 +1,8 @@
+# Optional dependencies for recorder/ (core civ6_ai/ requires Python stdlib only)
+opencv-python>=4.8.0
+numpy>=1.24.0
+comtypes>=1.4.0
+psutil>=5.9.0
+dxcam>=0.0.5
+mss>=9.0.0
+soundcard>=0.4.3
